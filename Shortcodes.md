@@ -1,3 +1,11 @@
+# Contents
+ - [Columns](#columns)
+ - [Groups and Teams](#groups-and-teams)
+ - [Images](#images)
+ - [Pull Quotes](#pull-quotes)
+
+***
+
 Different shortcodes are available to achieve different visual effects when creating content.
 
 Shortcodes are written where the first word is the name of the shortcode, followed by any parameters: `{{< name param1 param2 >}}`.
