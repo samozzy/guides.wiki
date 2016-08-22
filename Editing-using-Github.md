@@ -22,6 +22,11 @@ You will need:
 		title = ""
 		toc = true
 
+ ## For news posts, there are additional front matter parameters:
+		author = []
+		categories = [""]
+		tags = [""]
+
 The page `description` is shown below the main page title, so make it short and snappy.
 
 The `draft` status determines whether the page will be generated or not. Set it as true to make it not generated, but feel free to commit draft pages to work on them later or share with others. Build draft pages locally with the `-D` flag in Hugo.
@@ -30,3 +35,6 @@ The `draft` status determines whether the page will be generated or not. Set it 
 
 `toc` stands for Table of Contents and determines whether the contents will show or not. If set to true, the horizontal menu will show on all large devices, and link to each h1 tag on the page. If there are no h1 tags, the menu will not show. 
 
+`author` is the name of the person who wrote the post. The default (if left blank) is `Beeston HQ`. 
+
+`tags` and `categories` are used for organising our content. There is an explanation on how to use them on the home page of the Wiki.
