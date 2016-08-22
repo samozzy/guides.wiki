@@ -8,6 +8,8 @@
 
 Different shortcodes are available to achieve different visual effects when creating content.
 
+Also available are all of the shortcodes [built-in to Hugo](https://gohugo.io/extras/shortcodes/) - `Highlight`, `figure`, `ref/relref`, `Twitter`, `YouTube`, `Vimeo`, etc.
+
 Shortcodes are written where the first word is the name of the shortcode, followed by any parameters: `{{< name param1 param2 >}}`.
 
 Some shortcodes need closing, because they do things to the content within them. For instance, while the `img` shortcode does not need closing, the `pull` shortcode does. Shortcodes are closed using a slash: `{{< /name >}}`
