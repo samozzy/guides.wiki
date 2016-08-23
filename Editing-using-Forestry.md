@@ -1,3 +1,7 @@
+Using Forestry is the best place to start with editing this website. It allows editing all of the webpages, as well as the site's main settings and any data files we make use of.
+
+**Please Note:** It is not currently possible to edit the home page using Forestry. See Issue #30.
+
 # Contents
  - [News Posts](#news)
  - [Top-Level Pages](#top-level-pages)
@@ -6,8 +10,6 @@
  - [Chunks](#chunks)
  - [Data Files](#data-files)
  - [Forestry Settings](#forestry-settings)
-
-Using Forestry is the best place to start with editing this website. It allows editing all of the webpages, as well as the site's main settings and any data files we make use of.
 
 # News
 When you login to Forestry, you'll be in the News list. From here, you can make a new news post, or edit any existing posts by clicking on it. All of the fields should be self-explanatory, and you can edit all of the properties here. Date and Time are related to the publish date and time of the post.
