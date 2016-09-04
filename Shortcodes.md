@@ -3,6 +3,7 @@
  - [Groups and Teams](#groups-and-teams)
  - [Images](#images)
  - [Pull Quotes](#pull-quotes)
+ - [Embedding albums from Flickr](#embedding-flickr-albums)
 
 ***
 
@@ -86,3 +87,16 @@ Example:
 			This paragraph has some text. The pull-quote will go before it.
 		{{< /pull >}}
 
+## Embedding Flickr Albums
+
+This is super easy to do, and a shortcode has been made so that everything works on devices of all shapes and sizes.
+First, you want to go to the Flickr album of your choice, and press the share button (arrow pointing to the right).
+From here, on the 'Share' tab, copy and paste the code you are presented with.
+
+When editing the webpage, simply put the shortcode `{{< flickr >}}` around the code from the Flickr website:
+Example
+		{{< flickr >}}
+			... Flickr code ...
+		{{< /flickr >}}
+
+To fit with our theme, please tick the box for Footer only.
