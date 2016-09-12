@@ -3,6 +3,7 @@
  - [Groups and Teams](#groups-and-teams)
  - [Images](#images)
  - [Pull Quotes](#pull-quotes)
+ - [Buttons](#buttons)
  - [Embedding albums from Flickr](#embedding-flickr-albums)
 
 ***
@@ -86,6 +87,14 @@ Example:
 		{{< pull "This text will be pulled to the right-hand-side" right >}}
 			This paragraph has some text. The pull-quote will go before it.
 		{{< /pull >}}
+
+## Buttons
+
+See those cool raspberry buttons that are also links? You can do it too - just use the `{{< button >}}` shortcode. Wrap that around the text that you want to appear in the button and, hey presto, a button appears.
+
+To make the button a link, using Markdown link syntax: `[Link text](http://website.com)`, just put the shortcode within the square brackets:
+
+`[ {{< button >}} Button text {{< /button >}} ](http://website.com)`
 
 ## Embedding Flickr Albums
 
